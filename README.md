@@ -27,7 +27,7 @@
 | Project | Description | Status |
 |---|---|---|
 | [Mini Cloud Infrastructure](https://github.com/Unwritten-one/mini-cloud-infrastructure) | Multi-node cloud environment using KVM/QEMU and a custom scheduler. | ✅ Completed |
-| FocalNet Research | PyTorch-based image restoration research (dehazing/desnowing). | ✅ Completed |
+| [FocalNet Research](https://github.com/Amangp/FocalNet) | PyTorch-based image restoration research (dehazing/desnowing). | ✅ Completed |
 | [CampusHub Vuln Lab](https://github.com/Unwritten-one/vuln-lab) | Intentionally vulnerable Flask application for OWASP Top 10 security practice. | 🟡 In Progress |
 | Rainfall Classification | Team project using machine learning for rainfall classification. | ✅ Completed |
 
